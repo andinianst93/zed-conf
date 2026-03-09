@@ -1,0 +1,98 @@
+{
+  "soft_wrap": "preferred_line_length",
+  "diagnostics": {
+    "inline": {
+      "enabled": true
+    },
+    "include_warnings": true
+  },
+  "prettier": {
+    "allowed": true
+  },
+  "vim_mode": true,
+  "ui_font_size": 14,
+  "buffer_font_size": 14.0,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark"
+  },
+  // Go-specific settings
+  "languages": {
+    "Go": {
+      "tab_size": 4,
+      "hard_tabs": true,
+      "format_on_save": "on",
+      "formatter": "language_server",
+      "code_actions_on_format": {
+        "source.organizeImports": true
+      }
+    }
+  },
+  // LSP settings
+  "lsp": {
+    "yaml-language-server": {
+      "settings": {
+        "yaml": {
+          "validate": false
+        }
+      }
+    },
+    "gopls": {
+      "initialization_options": {
+        "usePlaceholders": true,
+        "completeUnimported": true,
+        "staticcheck": true,
+        "gofumpt": true,
+        "analyses": {
+          "unusedparams": true,
+          "shadow": true,
+          "nilness": true,
+          "unusedwrite": true
+        },
+        "codelenses": {
+          "run_govulncheck": true,
+          "tidy": true,
+          "upgrade_dependency": true,
+          "generate": true
+        },
+        "hints": {
+          "assignVariableTypes": true,
+          "compositeLiteralFields": true,
+          "compositeLiteralTypes": true,
+          "constantValues": true,
+          "functionTypeParameters": true,
+          "parameterNames": true,
+          "rangeVariableTypes": true
+        }
+      }
+    }
+  },
+  // File associations
+  "file_types": {
+    "Go": ["go"],
+    "Go Module": ["go.mod"],
+    "Go Sum": ["go.sum"],
+    "Helm": ["templates/**/*.yaml", "templates/**/*.tpl"]
+  },
+  "show_edit_predictions": false,
+  "inlay_hints": {
+    "enabled": true
+  },
+  "autosave": "on_focus_change",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  // Git settings
+  "git": {
+    "inline_blame": {
+      "enabled": true
+    }
+  },
+  // Terminal settings
+  "terminal": {
+    "shell": {
+      "program": "bash"
+    },
+    "font_size": 14
+  }
+}
